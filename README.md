@@ -79,4 +79,4 @@ Working on a similar question? We'd like to hear what you're building. **[Contac
 
 ---
 
-<p align="center">✨ <sub>Orion Cognition · London</sub> ✨</p>
+<p align="center"> <sub>Orion Cognition · London</sub> </p>
