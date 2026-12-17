@@ -1,6 +1,8 @@
 <p align="center">
   <a href="https://orioncognition.vercel.app">
-    <img src="https://raw.githubusercontent.com/orioncognition/.github/main/profile/orion-github-banner.png" width="100%" alt="Orion Cognition: Independent AI Research">
+
+<img width="2172" height="724" alt="orion-github-banner" src="https://github.com/user-attachments/assets/d999ae31-6185-45a6-8739-6b1042d1712a" />
+
   </a>
 </p>
 
