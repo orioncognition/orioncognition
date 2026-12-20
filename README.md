@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://orioncognition.vercel.app"><img src="https://img.shields.io/badge/🌐_Website-0b0c0f?style=for-the-badge" alt="Website"></a>
-  <a href="https://orioncognition.vercel.app/projects"><img src="https://img.shields.io/badge/🧪_Projects-0b0c0f?style=for-the-badge" alt="Projects"></a>
+  <a href="https://www.orioncognition.co.uk/"><img src="https://img.shields.io/badge/🧪_Projects-0b0c0f?style=for-the-badge" alt="Projects"></a>
   <a href="https://orioncognition.vercel.app/notes"><img src="https://img.shields.io/badge/📓_Lab_notes-0b0c0f?style=for-the-badge" alt="Lab notes"></a>
   <a href="https://orioncognition.vercel.app/#contact"><img src="https://img.shields.io/badge/✉️_Contact-0b0c0f?style=for-the-badge" alt="Contact"></a>
 </p>
