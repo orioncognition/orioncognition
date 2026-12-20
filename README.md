@@ -37,7 +37,7 @@ We pick questions we can investigate ourselves, build something to test them, an
 
 ## 🧪 Planned experiments
 
-### 🚣 [RowCoach](https://orioncognition.vercel.app/projects/rowcoach)
+### 🚣 [RowCoach](https://www.orioncognition.co.uk/projects/rowcoach)
 > What can a model identify about a rower's stroke from video footage?
 
 `Perception` `Video`
