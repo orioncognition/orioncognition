@@ -9,10 +9,10 @@
 <p align="center"><em>Curious questions, built into experiments.</em></p>
 
 <p align="center">
-  <a href="https://orioncognition.vercel.app"><img src="https://img.shields.io/badge/🌐_Website-0b0c0f?style=for-the-badge" alt="Website"></a>
-  <a href="https://www.orioncognition.co.uk/"><img src="https://img.shields.io/badge/🧪_Projects-0b0c0f?style=for-the-badge" alt="Projects"></a>
-  <a href="https://orioncognition.vercel.app/notes"><img src="https://img.shields.io/badge/📓_Lab_notes-0b0c0f?style=for-the-badge" alt="Lab notes"></a>
-  <a href="https://orioncognition.vercel.app/#contact"><img src="https://img.shields.io/badge/✉️_Contact-0b0c0f?style=for-the-badge" alt="Contact"></a>
+  <a href="https://www.orioncognition.co.uk/"><img src="https://img.shields.io/badge/🌐_Website-0b0c0f?style=for-the-badge" alt="Website"></a>
+  <a href="https://www.orioncognition.co.uk/projects"><img src="https://img.shields.io/badge/🧪_Projects-0b0c0f?style=for-the-badge" alt="Projects"></a>
+  <a href="https://www.orioncognition.co.uk/notes"><img src="https://img.shields.io/badge/📓_Lab_notes-0b0c0f?style=for-the-badge" alt="Lab notes"></a>
+  <a href="https://www.orioncognition.co.uk/#contact"><img src="https://img.shields.io/badge/✉️_Contact-0b0c0f?style=for-the-badge" alt="Contact"></a>
 </p>
 
 ---
@@ -42,13 +42,11 @@ We pick questions we can investigate ourselves, build something to test them, an
 
 `Perception` `Video`
 
-### 🛞 [Language-model-controlled LEGO rover](https://orioncognition.vercel.app/projects/lego-rover)
+### 🛞 [Language-model-controlled LEGO rover](https://www.orioncognition.co.uk/projects/lego-rover)
 > Can a language model steer a small LEGO rover from plain-English instructions?
 
 `Physical AI` `Hardware`
 
-### 📚 [History and philosophy of science benchmark](https://orioncognition.vercel.app/projects/hps-benchmark)
-> What kinds of mistakes do models make on history and philosophy of science questions, and which ones recur?
 
 `Open questions` `Evaluation`
 
@@ -75,7 +73,7 @@ flowchart LR
 
 ## 🤝 Get in touch
 
-Working on a similar question? We'd like to hear what you're building. **[Contact us through the website →](https://orioncognition.vercel.app/#contact)**
+Working on a similar question? We'd like to hear what you're building. **[Contact us through the website →](https://www.orioncognition.co.uk/#contact)**
 
 ---
 
